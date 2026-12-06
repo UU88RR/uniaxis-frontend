@@ -1,5 +1,6 @@
 "use client";
 
+import '@/lib/storage/localDb';
 import { useEffect, useState } from "react";
 
 export default function PwaManager() {
